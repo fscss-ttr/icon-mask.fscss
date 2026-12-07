@@ -21,13 +21,13 @@ Include FSCSS v1.1.24 or higher, then import **icon-mask** via `@import`:
 
 This (better)
 
-```
+```css
 @import(exec(_init icon-mask))
 ```
 
 Or this
 
-```
+```css
 @import((*) from icon-mask)
 ```
 
@@ -37,7 +37,7 @@ The library supports FSCSS **1.1.24+**. Once imported, all `icon-*` macros are a
 
 ### Quick setup with the full pack
 
-```
+```css
 @icon-pack()
 ```
 
@@ -45,7 +45,7 @@ This outputs the base `.icon` styles and all 24 icon classes in one call.
 
 ### Manual setup
 
-```
+```css
 @icon-base()
 @icon-home()
 @icon-chart()
@@ -54,7 +54,7 @@ This outputs the base `.icon` styles and all 24 icon classes in one call.
 
 ### Theming
 
-```
+```css
 :root {
   @icon-color(#10b981)
   @icon-size(20px)
@@ -63,7 +63,7 @@ This outputs the base `.icon` styles and all 24 icon classes in one call.
 
 ### Dynamic icon by name
 
-```
+```css
 @icon(home)
 @icon(chart)
 @icon(notifications)
@@ -75,14 +75,14 @@ This resolves to `@icon-home()`, `@icon-chart()`, `@icon-notifications()` at com
 
 Each icon macro accepts an optional class override:
 
-```
+```css
 @icon-home(.nav-home)
 @icon-chart(.sidebar-chart)
 ```
 
 ### Custom base element
 
-```
+```css
 @icon-base(.my-icon, 32px)
 ```
 
